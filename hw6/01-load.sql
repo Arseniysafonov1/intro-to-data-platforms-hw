@@ -20,3 +20,5 @@ DISTRIBUTED BY (pickup_zone_id);
 INSERT INTO team25_arevsafonov_taxi_int SELECT * FROM team25_arevsafonov_taxi_ext;
 
 ANALYZE team25_arevsafonov_taxi_int;
+
+DROP EXTERNAL TABLE IF EXISTS team25_arevsafonov_taxi_ext;
